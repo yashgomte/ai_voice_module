@@ -1,0 +1,21 @@
+# API
+fastapi
+uvicorn
+
+# AI / ML
+openai
+openai-whisper
+torch
+tiktoken
+
+# Text to Speech
+elevenlabs
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Utilities
+python-dotenv
+pydantic
+python-multipart
