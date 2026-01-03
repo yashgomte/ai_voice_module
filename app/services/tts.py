@@ -13,8 +13,8 @@ class TextToSpeechService:
     def speak(self, text: str) -> bytes:
         audio_stream = self.client.text_to_speech.convert(
             text=text,
-            voice_id="5BpR1faGurZKkuCK05Ef",  # samay
-            model_id="eleven_turbo_v2",      # ✅ FREE TIER MODEL
+            voice_id="ZmMj3zzbqPXpZPgBcZU8",  # samay
+            model_id="eleven_multilingual_v2",      # ✅ FREE TIER MODEL
             output_format="mp3_44100_128"
         )
 
